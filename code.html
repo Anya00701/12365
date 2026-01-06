@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Payvand Mobile App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    graphite: "#111827",
+                    navy: "#0B1F3A",
+                    light: "#F8FAFC",
+                    amber: {
+                        DEFAULT: "#F59E0B",
+                        dark: "#D97706",
+                        light: "#FCD34D",
+                    },
+                    slate: {
+                        400: "#94A3B8",
+                    }
+                },
+                fontFamily: {
+                    sans: ["Inter", "sans-serif"],
+                },
+                borderRadius: {
+                    DEFAULT: "0.75rem",
+                    "xl": "1rem",
+                    "2xl": "1.5rem",
+                    "3xl": "2rem",
+                },
+                boxShadow: {
+                    'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.2)',
+                    'card': '0 2px 10px rgba(0, 0, 0, 0.05)',
+                    'glow': '0 0 15px rgba(245, 158, 11, 0.25)',
+                    'inner-light': 'inset 0 1px 0 rgba(255, 255, 255, 0.1)',
+                    'metallic': '0 4px 6px -1px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255,255,255,0.1)',
+                },
+                backgroundImage: {
+                    'metallic-dark': 'linear-gradient(135deg, #1f2937 0%, #111827 100%)',
+                    'gold-gradient': 'linear-gradient(135deg, #FCD34D 0%, #F59E0B 100%)',
+                }
+            },
+        },
+    };
+</script>
+<style>
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    body {
+        min-height: max(884px, 100dvh);
+    }
+    .icon-metallic {
+        background: linear-gradient(145deg, #1f2937, #0f172a);
+        border: 1px solid rgba(255,255,255,0.05);
+        box-shadow: 
+            5px 5px 10px #0b111e, 
+            -5px -5px 10px #273546;
+    }
+    .text-gold-gradient {
+        background: linear-gradient(to bottom right, #FCD34D, #F59E0B);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+    }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gradient-to-br from-navy to-graphite font-sans text-white min-h-screen pb-20 selection:bg-amber selection:text-white">
+<header class="sticky top-0 z-50 bg-navy/90 backdrop-blur-md shadow-sm border-b border-white/5 px-4 py-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="flex flex-col gap-[3px] justify-center">
+<div class="w-5 h-1 bg-gradient-to-r from-amber-light to-amber rounded-full"></div>
+<div class="w-7 h-1 bg-gradient-to-r from-amber-light to-amber rounded-full"></div>
+<div class="w-4 h-1 bg-gradient-to-r from-amber-light to-amber rounded-full"></div>
+</div>
+<span class="text-xl font-bold text-white tracking-tight">Payvand</span>
+</div>
+<div class="hidden md:flex flex-col items-center">
+<span class="text-[10px] text-slate-400 uppercase tracking-wide">Terminal Online</span>
+<span class="font-mono text-sm font-medium text-white">K-341410</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden sm:flex bg-graphite rounded-full p-1 text-xs font-medium border border-white/10 shadow-inner">
+<button class="px-2 py-1 rounded-full bg-gradient-to-br from-amber to-amber-dark text-white shadow-sm font-bold">TJ</button>
+<button class="px-2 py-1 text-slate-400 hover:text-white transition-colors">RU</button>
+</div>
+<a class="flex items-center gap-1 text-xs font-semibold hover:text-amber transition-colors text-white" href="tel:988886161">
+<span class="material-icons-round text-base text-amber">support_agent</span>
+<span class="hidden sm:inline">98 888-61-61</span>
+</a>
+<button class="p-2 rounded-full bg-graphite text-slate-400 hover:bg-white/10 transition-colors border border-white/10 shadow-metallic">
+<span class="material-icons-round text-lg">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<div class="mx-4 mt-4">
+<div class="bg-graphite rounded-full py-2 px-4 shadow-metallic border border-white/5 overflow-hidden relative flex items-center">
+<span class="material-icons-round text-amber mr-2 text-lg animate-pulse">campaign</span>
+<div class="whitespace-nowrap overflow-hidden w-full">
+<p class="text-xs sm:text-sm text-slate-400 animate-[marquee_15s_linear_infinite]">
+                Хуш омадед! Қабули пардохтҳо зиёда ба <span class="text-amber font-bold">94</span> намуди хизматрасониҳо. • Акция: Бо корти "City Card" пардохт намоед ва <span class="text-amber font-bold">5%</span> кешбэк гиред!
+            </p>
+</div>
+</div>
+</div>
+<main class="p-4 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 space-y-6">
+<section>
+<div class="flex items-center gap-2 mb-3 px-1">
+<div class="w-1 h-5 bg-gradient-to-b from-amber-light to-amber rounded-full"></div>
+<h2 class="text-lg font-bold text-white">Фаврӣ <span class="text-slate-400 font-normal text-base">/ Top Providers</span></h2>
+</div>
+<div class="flex gap-3 overflow-x-auto hide-scrollbar pb-4 pt-1">
+<button class="flex-shrink-0 w-24 h-24 bg-light rounded-2xl flex flex-col items-center justify-center gap-2 shadow-card hover:shadow-glow hover:-translate-y-1 transition-all duration-200 group border border-transparent">
+<div class="w-11 h-11 rounded-xl icon-metallic flex items-center justify-center border-t border-white/10">
+<span class="material-icons-round text-gold-gradient text-2xl drop-shadow-sm">wifi</span>
+</div>
+<span class="text-[10px] font-medium text-center leading-tight text-graphite group-hover:text-amber-dark transition-colors">Babilon-M</span>
+</button>
+<button class="flex-shrink-0 w-24 h-24 bg-light rounded-2xl flex flex-col items-center justify-center gap-2 shadow-card hover:shadow-glow hover:-translate-y-1 transition-all duration-200 group border border-transparent">
+<div class="w-11 h-11 rounded-xl icon-metallic flex items-center justify-center border-t border-white/10">
+<span class="material-icons-round text-gold-gradient text-2xl drop-shadow-sm">cell_tower</span>
+</div>
+<span class="text-[10px] font-medium text-center leading-tight text-graphite group-hover:text-amber-dark transition-colors">MegaFon</span>
+</button>
+<button class="flex-shrink-0 w-24 h-24 bg-light rounded-2xl flex flex-col items-center justify-center gap-2 shadow-card hover:shadow-glow hover:-translate-y-1 transition-all duration-200 group border border-transparent">
+<div class="w-11 h-11 rounded-xl icon-metallic flex items-center justify-center border-t border-white/10">
+<span class="material-icons-round text-gold-gradient text-2xl drop-shadow-sm">language</span>
+</div>
+<span class="text-[10px] font-medium text-center leading-tight text-graphite group-hover:text-amber-dark transition-colors">Tcell</span>
+</button>
+<button class="flex-shrink-0 w-24 h-24 bg-light rounded-2xl flex flex-col items-center justify-center gap-2 shadow-card hover:shadow-glow hover:-translate-y-1 transition-all duration-200 group border border-transparent">
+<div class="w-11 h-11 rounded-xl icon-metallic flex items-center justify-center border-t border-white/10">
+<span class="material-icons-round text-gold-gradient text-2xl drop-shadow-sm">flash_on</span>
+</div>
+<span class="text-[10px] font-medium text-center leading-tight text-graphite group-hover:text-amber-dark transition-colors">ZET-Mobile</span>
+</button>
+<button class="flex-shrink-0 w-24 h-24 bg-light rounded-2xl flex flex-col items-center justify-center gap-2 shadow-card hover:shadow-glow hover:-translate-y-1 transition-all duration-200 group border border-transparent">
+<div class="w-11 h-11 rounded-xl icon-metallic flex items-center justify-center border-t border-white/10">
+<span class="material-icons-round text-gold-gradient text-2xl drop-shadow-sm">account_balance_wallet</span>
+</div>
+<span class="text-[10px] font-medium text-center leading-tight text-graphite group-hover:text-amber-dark transition-colors">DC City</span>
+</button>
+<button class="flex-shrink-0 w-24 h-24 bg-light rounded-2xl flex flex-col items-center justify-center gap-2 shadow-card hover:shadow-glow hover:-translate-y-1 transition-all duration-200 group border border-transparent relative">
+<span class="absolute top-1 right-1 bg-gradient-to-r from-amber to-amber-dark text-white shadow-sm font-bold text-[9px] px-1.5 py-0.5 rounded-md border border-white/20">0%</span>
+<div class="w-11 h-11 rounded-xl icon-metallic flex items-center justify-center border-t border-white/10">
+<span class="material-icons-round text-gold-gradient text-2xl drop-shadow-sm">eco</span>
+</div>
+<span class="text-[10px] font-medium text-center leading-tight text-graphite group-hover:text-amber-dark transition-colors">Alif</span>
+</button>
+</div>
+</section>
+<div class="flex flex-wrap gap-2">
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-graphite border border-white/10 text-slate-400 text-xs font-medium hover:bg-amber hover:text-navy hover:border-amber transition-all shadow-metallic">
+<span class="material-icons-round text-sm text-amber group-hover:text-navy">public</span> Шабакаҳои иҷтимоӣ
+            </button>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-graphite border border-white/10 text-slate-400 text-xs font-medium hover:bg-amber hover:text-navy hover:border-amber transition-all shadow-metallic">
+<span class="material-icons-round text-sm text-amber group-hover:text-navy">sports_soccer</span> Букмекеҳо
+            </button>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-graphite border border-white/10 text-slate-400 text-xs font-medium hover:bg-amber hover:text-navy hover:border-amber transition-all shadow-metallic">
+<span class="material-icons-round text-sm text-amber group-hover:text-navy">campaign</span> Эълон
+            </button>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-graphite border border-white/10 text-slate-400 text-xs font-medium hover:bg-amber hover:text-navy hover:border-amber transition-all shadow-metallic">
+<span class="material-icons-round text-sm text-amber group-hover:text-navy">local_taxi</span> Такси
+            </button>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-graphite border border-white/10 text-slate-400 text-xs font-medium hover:bg-amber hover:text-navy hover:border-amber transition-all shadow-metallic">
+<span class="material-icons-round text-sm text-amber group-hover:text-navy">tv</span> TV
+            </button>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">smartphone</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Алоқаи <br/> мобилӣ</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">call</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Телефони <br/> хонагӣ</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">router</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Интернет <br/> провайдерҳо</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">credit_card</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Хизматрас. <br/> бонкӣ</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">water_drop</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Хизматрасонии <br/> коммуналӣ</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">local_police</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">БДА <br/> Маълумоти ҷаримаҳо</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">account_balance_wallet</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Ҳамёнҳои <br/> электронӣ</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">public</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Операторони <br/> хориҷӣ</h3>
+</div>
+<div class="bg-light rounded-xl p-4 shadow-card hover:shadow-glow transition-all cursor-pointer group border border-transparent hover:border-amber/30 relative overflow-hidden">
+<div class="w-12 h-12 rounded-xl icon-metallic flex items-center justify-center mb-3 group-hover:scale-105 transition-transform border-t border-white/10 shadow-lg">
+<span class="material-icons-round text-gold-gradient text-3xl drop-shadow-sm">more_horiz</span>
+</div>
+<h3 class="font-semibold text-sm leading-snug text-graphite group-hover:text-amber-dark transition-colors">Хидмати <br/> ғайра</h3>
+</div>
+</div>
+</div>
+<aside class="lg:col-span-1 h-full">
+<div class="bg-navy rounded-3xl p-6 h-full min-h-[500px] flex flex-col justify-between relative overflow-hidden shadow-2xl border border-white/5">
+<div class="absolute top-0 right-0 w-64 h-64 bg-amber/10 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-900/20 rounded-full blur-3xl -ml-16 -mb-16 pointer-events-none"></div>
+<div class="relative z-10">
+<div class="inline-flex items-center gap-1 bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-md mb-6 animate-pulse shadow-lg shadow-red-900/50">
+<span class="w-1.5 h-1.5 bg-white rounded-full"></span> LIVE
+                </div>
+<h2 class="text-3xl font-bold text-white mb-4 leading-tight">
+                    Экрани худро <br/> фармоиш <br/> диҳед!
+                </h2>
+<p class="text-slate-400 text-sm leading-relaxed mb-8">
+                    Беҳтарин сифат ва нархи дастрас барои тиҷорати шумо.
+                </p>
+<div class="relative h-48 w-full flex justify-center items-end">
+<div class="w-3/4 h-full bg-gradient-to-t from-graphite to-navy rounded-t-xl border-t border-x border-white/10 opacity-70 relative">
+<div class="absolute bottom-4 right-4 w-2 h-16 bg-white/20 rounded-full shadow-lg"></div>
+</div>
+</div>
+</div>
+<div class="bg-graphite/60 backdrop-blur-md rounded-2xl p-5 border border-white/10 mt-auto relative z-10 text-center shadow-lg">
+<div class="text-white text-lg font-bold mb-1">+992 918 <span class="text-amber">41 17 17</span></div>
+<div class="text-amber text-2xl font-black mb-2 tracking-widest">17 17</div>
+<a class="text-white/80 text-xs font-semibold hover:text-amber transition-colors uppercase tracking-wide" href="#">www.led.tj</a>
+</div>
+</div>
+</aside>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-navy/95 backdrop-blur-md border-t border-white/10 px-6 py-3 flex justify-between items-center md:hidden z-50">
+<a class="flex flex-col items-center gap-1 text-amber" href="#">
+<span class="material-icons-round">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-white transition-colors" href="#">
+<span class="material-icons-round">history</span>
+<span class="text-[10px] font-medium">History</span>
+</a>
+<div class="relative -top-6">
+<button class="w-14 h-14 bg-gradient-to-br from-amber to-amber-dark text-white rounded-full shadow-lg shadow-amber/20 flex items-center justify-center hover:scale-105 hover:bg-amber transition-all border-4 border-navy">
+<span class="material-icons-round text-2xl">qr_code_scanner</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-white transition-colors" href="#">
+<span class="material-icons-round">favorite_border</span>
+<span class="text-[10px] font-medium">Saved</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-white transition-colors" href="#">
+<span class="material-icons-round">person_outline</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+<style>
+    @keyframes marquee {
+        0% { transform: translateX(100%); }
+        100% { transform: translateX(-100%); }
+    }
+</style>
+</body></html>
